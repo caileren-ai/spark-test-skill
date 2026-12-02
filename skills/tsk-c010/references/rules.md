@@ -1,1 +1,1 @@
-Rule version B: include TSK_C010_B.
+Rule version A: include TSK_C010_A.
